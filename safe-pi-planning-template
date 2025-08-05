@@ -1,0 +1,31 @@
+# SAFe PI Planning Toolkit – Banking Program
+
+## 🧭 Overview
+This repository contains templates and best practices I used to facilitate Program Increment (PI) Planning sessions under the SAFe framework at XZY Bank. 
+These sessions aligned multiple Agile teams toward shared objectives and delivery goals.
+
+## 🎯 Objectives
+- Align team backlogs with program-level priorities
+- Identify cross-team dependencies and risks
+- Foster collaboration across distributed teams and vendors
+- Enable Inspect & Adapt sessions for continuous improvement
+
+## 🧰 Contents
+- `PI_Planning_Agenda.md`: Sample 2-day PI Planning agenda
+- `Team_Breakout_Template.md`: Template for team breakout planning
+- `Program_Board.png`: Sample anonymized program board showing dependencies
+- `Inspect_Adapt_Notes.md`: Summary of I&A sessions and improvement actions
+
+## 🛠 Tools Used
+- Jira (for team boards and dependencies)
+- Confluence (for documentation and planning)
+- Miro / Whiteboard tools (for visual collaboration)
+
+## 🧠 My Role
+- Facilitated PI Planning across multiple teams
+- Ensured alignment with SAFe release train objectives
+- Captured risks, dependencies, and improvement actions
+- Coached teams on effective breakout planning and commitment setting
+
+## 📌 Highlights
+PI Planning helped synchronize delivery across banking operations and enabled better roadmap visibility for stakeholders and leadership.
